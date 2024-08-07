@@ -3,77 +3,6 @@
   "last_link_id": 57,
   "nodes": [
     {
-      "id": 22,
-      "type": "CogVideoSampler",
-      "pos": [
-        1041,
-        342
-      ],
-      "size": {
-        "0": 315,
-        "1": 334
-      },
-      "flags": {},
-      "order": 4,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "pipeline",
-          "type": "COGVIDEOPIPE",
-          "link": 36
-        },
-        {
-          "name": "positive",
-          "type": "CONDITIONING",
-          "link": 55,
-          "slot_index": 1
-        },
-        {
-          "name": "negative",
-          "type": "CONDITIONING",
-          "link": 57
-        },
-        {
-          "name": "samples",
-          "type": "LATENT",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "cogvideo_pipe",
-          "type": "COGVIDEOPIPE",
-          "links": [
-            37
-          ],
-          "shape": 3
-        },
-        {
-          "name": "samples",
-          "type": "LATENT",
-          "links": [
-            38
-          ],
-          "shape": 3
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "CogVideoSampler"
-      },
-      "widgets_values": [
-        480,
-        720,
-        16,
-        8,
-        25,
-        6,
-        806286757407561,
-        "fixed",
-        "DDIM",
-        1
-      ]
-    },
-    {
       "id": 28,
       "type": "VHS_VideoCombine",
       "pos": [
@@ -82,7 +11,7 @@
       ],
       "size": [
         667.752197265625,
-        755.8347981770833
+        310
       ],
       "flags": {},
       "order": 6,
@@ -292,8 +221,8 @@
       "id": 11,
       "type": "CogVideoDecode",
       "pos": [
-        1138,
-        725
+        1140,
+        783
       ],
       "size": {
         "0": 210,
@@ -328,6 +257,79 @@
       "properties": {
         "Node name for S&R": "CogVideoDecode"
       }
+    },
+    {
+      "id": 22,
+      "type": "CogVideoSampler",
+      "pos": [
+        1041,
+        342
+      ],
+      "size": {
+        "0": 315,
+        "1": 382
+      },
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "pipeline",
+          "type": "COGVIDEOPIPE",
+          "link": 36
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 55,
+          "slot_index": 1
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 57
+        },
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "cogvideo_pipe",
+          "type": "COGVIDEOPIPE",
+          "links": [
+            37
+          ],
+          "shape": 3
+        },
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "links": [
+            38
+          ],
+          "shape": 3
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CogVideoSampler"
+      },
+      "widgets_values": [
+        480,
+        720,
+        16,
+        8,
+        25,
+        6,
+        806286757407561,
+        "fixed",
+        "DDIM",
+        16,
+        2,
+        1
+      ]
     }
   ],
   "links": [
@@ -400,10 +402,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.9090909090909092,
+      "scale": 0.8264462809917356,
       "offset": [
-        12.99028921497383,
-        38.21608107136124
+        253.92700064075518,
+        186.82608107136124
       ]
     }
   },
